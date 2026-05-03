@@ -1,0 +1,27 @@
+[
+  {
+    "home": "Inter",
+    "away": "Juventus",
+    "odds": { "H": 2.10, "D": 3.30, "A": 3.50, "OVER25": 1.85, "UNDER25": 1.95, "BTTS_YES": 1.90, "BTTS_NO": 1.80 }
+  },
+  {
+    "home": "Napoli",
+    "away": "Milan",
+    "odds": { "H": 2.40, "D": 3.20, "A": 3.10, "OVER25": 1.75, "UNDER25": 2.05, "BTTS_YES": 1.95, "BTTS_NO": 1.75 }
+  },
+  {
+    "home": "Roma",
+    "away": "Atalanta",
+    "odds": { "H": 2.50, "D": 3.40, "A": 2.80, "OVER25": 1.70, "UNDER25": 2.10, "BTTS_YES": 2.00, "BTTS_NO": 1.70 }
+  },
+  {
+    "home": "Lazio",
+    "away": "Fiorentina",
+    "odds": { "H": 2.20, "D": 3.30, "A": 3.40, "OVER25": 1.80, "UNDER25": 2.00, "BTTS_YES": 1.85, "BTTS_NO": 1.85 }
+  },
+  {
+    "home": "Bologna",
+    "away": "Torino",
+    "odds": { "H": 2.30, "D": 3.20, "A": 3.20, "OVER25": 1.90, "UNDER25": 1.90, "BTTS_YES": 1.85, "BTTS_NO": 1.85 }
+  }
+]
